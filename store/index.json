@@ -1,0 +1,280 @@
+{
+  "format": "fit3-face-pack-index",
+  "format_version": 2,
+  "generated": "2026-11-28T07:04:06Z",
+  "packs": [
+    {
+      "id": "shrey.casio-style",
+      "name": "Digital Classic",
+      "version": "1.2.0",
+      "creator": "Shrey",
+      "licence": "CC-BY-NC-4.0",
+      "description": "11 classic digital and ana-digi faces for the Galaxy Fit 3, built for its OLED screen.",
+      "file": "Digital-Classic.f3pack",
+      "format_version": 1,
+      "url": "https://raw.githubusercontent.com/ShreyashRoyzada/bandmate/main/store/Digital-Classic.f3pack",
+      "size": 5390088,
+      "sha256": "addd97ee0cd2d6de16ac511ea3bc5a4f372b1a7c569da0c3b56d9b3257cc69c2",
+      "faces": [
+        {
+          "face_id": "00011",
+          "name": "World Time",
+          "slot": "00011",
+          "new_face": false,
+          "needs": "Big info v40000",
+          "preview": "faces/00011-world-time/preview.png"
+        },
+        {
+          "face_id": "00015",
+          "name": "Frogman Diver",
+          "slot": "00015",
+          "new_face": false,
+          "needs": "Tracker 1 v40000",
+          "preview": "faces/00015-frogman-diver/preview.png"
+        },
+        {
+          "face_id": "00120",
+          "name": "Stealth Square",
+          "slot": "00120",
+          "new_face": false,
+          "needs": "Classic digital v40000",
+          "preview": "faces/00120-stealth-square/preview.png"
+        },
+        {
+          "face_id": "00108",
+          "name": "Pro Trek Compass",
+          "slot": "00108",
+          "new_face": false,
+          "needs": "Step count v40000",
+          "preview": "faces/00108-pro-trek-compass/preview.png"
+        },
+        {
+          "face_id": "00058",
+          "name": "Edifice Chrono",
+          "slot": "00058",
+          "new_face": false,
+          "needs": "Triple subdial v40000",
+          "preview": "faces/00058-edifice-chrono/preview.png"
+        },
+        {
+          "face_id": "00030",
+          "name": "Octagon Ana-Digi",
+          "slot": "00030",
+          "new_face": false,
+          "needs": "Modern Minimalist v10002",
+          "preview": "faces/00030-octagon-ana-digi/preview.png"
+        },
+        {
+          "face_id": "00005",
+          "name": "Illuminator",
+          "slot": "00005",
+          "new_face": false,
+          "needs": "Digital heart v40000",
+          "preview": "faces/00005-illuminator/preview.png"
+        },
+        {
+          "face_id": "00102",
+          "name": "Silver Alarm Chrono",
+          "slot": "00102",
+          "new_face": false,
+          "needs": "Fitness_pro_1 v40000",
+          "preview": "faces/00102-silver-alarm-chrono/preview.png"
+        },
+        {
+          "face_id": "00106",
+          "name": "World Time Silver",
+          "slot": "00106",
+          "new_face": false,
+          "needs": "Fitness pro 3 v40000",
+          "preview": "faces/00106-world-time-silver/preview.png"
+        },
+        {
+          "face_id": "00046",
+          "name": "Rectangle Dress",
+          "slot": "00046",
+          "new_face": false,
+          "needs": "Minimalist v40000",
+          "preview": "faces/00046-rectangle-dress/preview.png"
+        },
+        {
+          "face_id": "00001",
+          "name": "LCD Ana-Digi",
+          "slot": "00001",
+          "new_face": false,
+          "needs": "Analog 1 v40000",
+          "preview": "faces/00001-lcd-ana-digi/preview.png"
+        }
+      ],
+      "carries_original_faces": true,
+      "cover": "https://raw.githubusercontent.com/ShreyashRoyzada/bandmate/main/store/covers/Digital-Classic.png"
+    },
+    {
+      "id": "shrey.nothing-style",
+      "name": "Dot Theme",
+      "version": "1.2.0",
+      "creator": "Shrey",
+      "licence": "CC-BY-NC-4.0",
+      "description": "5 dot-matrix faces: big dotted numerals, light rings and one red accent.",
+      "file": "Dot-Theme.f3pack",
+      "format_version": 1,
+      "url": "https://raw.githubusercontent.com/ShreyashRoyzada/bandmate/main/store/Dot-Theme.f3pack",
+      "size": 1250541,
+      "sha256": "fcca5bc82064f89933c97fcb5f7c6263ec648e730921c5c1f32958b78fb700e7",
+      "faces": [
+        {
+          "face_id": "00106",
+          "name": "Dot Matrix",
+          "slot": "00106",
+          "new_face": false,
+          "needs": "Fitness pro 3 v40000",
+          "preview": "faces/00106-dot-matrix/preview.png"
+        },
+        {
+          "face_id": "00022",
+          "name": "Giant NDot",
+          "slot": "00022",
+          "new_face": false,
+          "needs": "Dynamic digital v40001",
+          "preview": "faces/00022-giant-ndot/preview.png"
+        },
+        {
+          "face_id": "00108",
+          "name": "Glyph Ring",
+          "slot": "00108",
+          "new_face": false,
+          "needs": "Step count v40000",
+          "preview": "faces/00108-glyph-ring/preview.png"
+        },
+        {
+          "face_id": "00006",
+          "name": "Capsule Matrix",
+          "slot": "00006",
+          "new_face": false,
+          "needs": "Info_4 v40001",
+          "preview": "faces/00006-capsule-matrix/preview.png"
+        },
+        {
+          "face_id": "00046",
+          "name": "Nothing Analog",
+          "slot": "00046",
+          "new_face": false,
+          "needs": "Minimalist v40000",
+          "preview": "faces/00046-nothing-analog/preview.png"
+        }
+      ],
+      "carries_original_faces": true,
+      "cover": "https://raw.githubusercontent.com/ShreyashRoyzada/bandmate/main/store/covers/Dot-Theme.png"
+    },
+    {
+      "id": "shrey.space",
+      "name": "Space",
+      "version": "2.1.0",
+      "creator": "Shrey",
+      "licence": "CC-BY-NC-4.0",
+      "description": "10 animated space faces for the Galaxy Fit 3: Gargantua, Star Eater, Binary Holes, Andromeda, the Milky Way, Jupiter, Earth at night over India, the Moon, a great comet and star trails. Each lights up from black and moves smoothly. All install as new faces beside your others. The Moon is drawn from NASA's CGI Moon Kit (LRO data, NASA Scientific Visualization Studio); Jupiter from Cassini's map (NASA/JPL/Space Science Institute, PIA07782).",
+      "file": "Space.f3pack",
+      "format_version": 2,
+      "url": "https://raw.githubusercontent.com/ShreyashRoyzada/bandmate/main/store/Space.f3pack",
+      "size": 16877314,
+      "sha256": "ac3b6581d57251476c5c17050affc6095112d75ac652095f0e9a50b5b3363a60",
+      "faces": [
+        {
+          "face_id": "00234",
+          "name": "Gargantua",
+          "slot": "00234",
+          "new_face": true,
+          "needs": "Info 2 v40000",
+          "preview": "faces/00234-gargantua/preview.png"
+        },
+        {
+          "face_id": "00242",
+          "name": "Star Eater",
+          "slot": "00242",
+          "new_face": true,
+          "needs": "Info 2 v40000",
+          "preview": "faces/00242-star-eater/preview.png"
+        },
+        {
+          "face_id": "00243",
+          "name": "Binary Holes",
+          "slot": "00243",
+          "new_face": true,
+          "needs": "Info 2 v40000",
+          "preview": "faces/00243-binary-holes/preview.png"
+        },
+        {
+          "face_id": "00244",
+          "name": "Andromeda",
+          "slot": "00244",
+          "new_face": true,
+          "needs": "Info 2 v40000",
+          "preview": "faces/00244-andromeda/preview.png"
+        },
+        {
+          "face_id": "00245",
+          "name": "Milky Way",
+          "slot": "00245",
+          "new_face": true,
+          "needs": "Info 2 v40000",
+          "preview": "faces/00245-milky-way/preview.png"
+        },
+        {
+          "face_id": "00246",
+          "name": "Jupiter Storm",
+          "slot": "00246",
+          "new_face": true,
+          "needs": "Info 2 v40000",
+          "preview": "faces/00246-jupiter-storm/preview.png"
+        },
+        {
+          "face_id": "00247",
+          "name": "Earth at Night",
+          "slot": "00247",
+          "new_face": true,
+          "needs": "Info 2 v40000",
+          "preview": "faces/00247-earth-at-night/preview.png"
+        },
+        {
+          "face_id": "00248",
+          "name": "Moon",
+          "slot": "00248",
+          "new_face": true,
+          "needs": "Info 2 v40000",
+          "preview": "faces/00248-moon/preview.png"
+        },
+        {
+          "face_id": "00249",
+          "name": "Comet",
+          "slot": "00249",
+          "new_face": true,
+          "needs": "Info 2 v40000",
+          "preview": "faces/00249-comet/preview.png"
+        },
+        {
+          "face_id": "00250",
+          "name": "Star Trails",
+          "slot": "00250",
+          "new_face": true,
+          "needs": "Info 2 v40000",
+          "preview": "faces/00250-star-trails/preview.png"
+        }
+      ],
+      "carries_original_faces": true,
+      "cover": "https://raw.githubusercontent.com/ShreyashRoyzada/bandmate/main/store/covers/Space.png"
+    }
+  ],
+  "shared_slots": {
+    "00046": [
+      "Digital Classic: Rectangle Dress",
+      "Dot Theme: Nothing Analog"
+    ],
+    "00106": [
+      "Digital Classic: World Time Silver",
+      "Dot Theme: Dot Matrix"
+    ],
+    "00108": [
+      "Digital Classic: Pro Trek Compass",
+      "Dot Theme: Glyph Ring"
+    ]
+  }
+}

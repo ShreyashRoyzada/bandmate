@@ -30,6 +30,8 @@
   <img src="screenshots/ask-answer.png" width="200" alt="The coach answering from your numbers">
 </p>
 
+Bandmate is in English, Português (Brasil), Español, हिन्दी, Bahasa Indonesia, Deutsch, Français, Italiano and Türkçe. It follows your phone's language, or pick one in Settings.
+
 ## The tabs
 
 | Tab | What it's for |
@@ -37,7 +39,7 @@
 | **Today** | How hard to train, how much protein and how many calories are left, and when to go to bed. |
 | **Food** | Meals by photo, voice or a few words. |
 | **Workout** | Every session, with effort from heart rate, and its sets and weights. |
-| **Faces** | Your face packs, sent to the band. Digital Classic (11 faces) and Dot Theme (5) come with the app. |
+| **Faces** | Face packs, sent to the band. More face packs lists Digital Classic (11 faces), Dot Theme (5) and Space (10), and one tap adds a pack. |
 | **Progress** | Where your body is heading, and the charts behind it. |
 | **Ask** | The coach, by text or voice. |
 
@@ -65,10 +67,11 @@ Then a short tour shows what each tab is for. Settings has **Setup and tour** to
 
 ## Watch faces
 
-Any pack is a `.f3pack` file: open it with Bandmate, or tap **+** in Faces, and it's added.
+New packs show up in Faces under **More face packs**: tap **Get it** and it's added (Bandmate 1.1.0 or newer). Any pack is also a `.f3pack` file: open it with Bandmate, or tap **+** in Faces, and it's added.
 
 **Good to know:**
-- Each face in a pack is built on top of one of the watch's original faces, and Bandmate needs that original face on your phone once. For now the way to get one is [FitFace Studio](https://github.com/satvikgosai/fitface-studio) (free): download the face there, export it, and open the export with Bandmate. A face that says "Needs the original face" is waiting for this.
+- Each face in a pack is built on top of one of the watch's original faces. Packs like [Space](packs/Space.f3pack) carry that original face with them, so they're ready as soon as you add them (Bandmate 1.1.0 or newer).
+- Packs that don't carry it need the original face on your phone once. For now the way to get one is [FitFace Studio](https://github.com/satvikgosai/fitface-studio) (free): download the face there, export it, and open the export with Bandmate. A face that says "Needs the original face" is waiting for this.
 - Sending takes one extra step each time: switch the Fit3 Plugin's Nearby devices off for a minute so Bandmate can reach the band, then back on. The app tells you when.
 - Faces numbered 201 to 250 install beside your other faces. The rest replace the original face they're built on.
 
@@ -78,6 +81,7 @@ Any pack is a `.f3pack` file: open it with Bandmate, or tap **+** in Faces, and 
 - **Nearby devices:** to send faces to the band.
 - **Microphone:** only while you tap the mic to talk.
 - **Camera and photos:** only the photos you pick.
+- **Counting users:** once a day, a week and a month the app downloads a tiny file from this page, so its download count shows how many people use Bandmate. No ID and nothing about you or your health is sent. Turn it off in Settings, Your data.
 - **AI coach:** when you use it, a short summary of your recent days goes to Google's Gemini through your own key. On Google's free tier, Google may use what you send to improve its products.
 
 ## Support

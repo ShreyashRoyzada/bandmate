@@ -1,0 +1,43 @@
+# Writes down, once a day, how often each Bandmate usage-counter file has been downloaded.
+# The app downloads active-day.txt the first time it opens on a new day (and -week, -month likewise), so the
+# rise in each count from one row to the next is how many phones used the app in that day, week or month.
+# The counts go to stats/usage.csv on the usage-stats branch, so main stays clean.
+name: Usage counts
+
+on:
+  schedule:
+    - cron: "47 23 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  count:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Write down the counter downloads
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin usage-stats >/dev/null; then
+            git fetch origin usage-stats
+            git checkout -B usage-stats origin/usage-stats
+          else
+            git checkout --orphan usage-stats
+            git rm -rfq .
+          fi
+          mkdir -p stats
+          [ -f stats/usage.csv ] || echo "date,day,week,month" > stats/usage.csv
+          counts=$(gh api "repos/${{ github.repository }}/releases/tags/usage-counter" \
+            --jq '[.assets[] | {(.name): .download_count}] | add | "\(.["active-day.txt"] // 0),\(.["active-week.txt"] // 0),\(.["active-month.txt"] // 0)"')
+          echo "$(date -u +%F),$counts" >> stats/usage.csv
+          git add stats/usage.csv
+          git commit -qm "Usage counts $(date -u +%F)"
+          git push -q origin usage-stats

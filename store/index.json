@@ -1,7 +1,7 @@
 {
   "format": "fit3-face-pack-index",
   "format_version": 2,
-  "generated": "2026-11-28T07:04:06Z",
+  "generated": "2026-12-02T12:48:18Z",
   "packs": [
     {
       "id": "shrey.casio-style",
@@ -164,6 +164,63 @@
       ],
       "carries_original_faces": true,
       "cover": "https://raw.githubusercontent.com/ShreyashRoyzada/bandmate/main/store/covers/Dot-Theme.png"
+    },
+    {
+      "id": "shrey.game-faces",
+      "name": "Game Faces",
+      "version": "1.0.0",
+      "creator": "Shrey",
+      "licence": "Free fan art, non-commercial",
+      "description": "Five animated faces inspired by video games. RE7: an ECG that follows your real heart rate. HL Suit and Combine Suit: suit HUDs with battery, pulse and steps. Vice: a new city scene every minute. Halo: a motion tracker whose nav point is your step goal. Unofficial fan art, not affiliated with Capcom, Valve, Rockstar Games or Microsoft.",
+      "file": "Game-Faces.f3pack",
+      "format_version": 2,
+      "url": "https://raw.githubusercontent.com/ShreyashRoyzada/bandmate/main/store/Game-Faces.f3pack",
+      "size": 4193482,
+      "sha256": "8620033caba25c7f141bdb21e056b711bd0b3ec31960f74cb2fb6002b5c9549f",
+      "faces": [
+        {
+          "face_id": "00219",
+          "name": "RE7",
+          "slot": "00219",
+          "new_face": true,
+          "needs": "Info 2 v40000",
+          "preview": "faces/00219-re7/preview.png"
+        },
+        {
+          "face_id": "00217",
+          "name": "HL Suit",
+          "slot": "00217",
+          "new_face": true,
+          "needs": "Info 2 v40000",
+          "preview": "faces/00217-hl-suit/preview.png"
+        },
+        {
+          "face_id": "00216",
+          "name": "Combine Suit",
+          "slot": "00216",
+          "new_face": true,
+          "needs": "Info 2 v40000",
+          "preview": "faces/00216-combine-suit/preview.png"
+        },
+        {
+          "face_id": "00215",
+          "name": "Vice",
+          "slot": "00215",
+          "new_face": true,
+          "needs": "Info 2 v40000",
+          "preview": "faces/00215-vice/preview.png"
+        },
+        {
+          "face_id": "00214",
+          "name": "Halo",
+          "slot": "00214",
+          "new_face": true,
+          "needs": "Info 2 v40000",
+          "preview": "faces/00214-halo/preview.png"
+        }
+      ],
+      "carries_original_faces": true,
+      "cover": "https://raw.githubusercontent.com/ShreyashRoyzada/bandmate/main/store/covers/Game-Faces.png"
     },
     {
       "id": "shrey.space",
